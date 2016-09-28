@@ -12,7 +12,7 @@
 <strong>City:</strong> <span itemprop="addresslocality">Edinburgh</span><br/>
 
 <strong>State/Region:</strong> <span itemprop="addressRegion">Scotland, UK</span><br/>
-<strong>Postal code:</strong> <span itemprop="postalCode">EH15 1JA</span><br/>
+<strong>Postal code:</strong> <span itemprop="postalCode">EH?? </span><br/>
 <strong>Web Address:</strong> <div itemprop="webaddress" itemscope itemtype="http://www.bizstats.co.uk/ltd/dealin-green-ltd-SC536623">
 <a href="http://www.bizstats.co.uk/ltd/dealin-green-ltd-SC536623/">Registered address</a></div>
 </div>
